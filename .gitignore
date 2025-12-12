@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# ===========================================
+# IGNORE ALL IMAGES (to reduce repo size)
+# ===========================================
+
+# Ignore ALL images in images folder
+images/
+
+# Ignore ALL result images
+python_project/results/
+matlab_project/results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
